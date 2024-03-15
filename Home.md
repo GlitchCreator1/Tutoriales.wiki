@@ -22,4 +22,4 @@ Aquí **encontrarás una colección de scripts diseñados para ayudarte a compre
 * **Tutoriales de Roblox Studio:** https://create.roblox.com/docs/tutorials/first-experience
 * **Canal de YouTube:** https://www.youtube.com/@ElBubens/featured
 
-# **¡Esperamos que esta sección te sea útil para aprender y mejorar tus habilidades en la programación de Lua!**
+## **¡Esperamos que esta sección te sea útil para aprender y mejorar tus habilidades en la programación de Lua!**
