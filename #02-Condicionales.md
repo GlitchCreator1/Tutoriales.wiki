@@ -46,10 +46,10 @@ En este ejemplo, primero definimos dos variables, `numero1` y `numero2`. Luego, 
 
 # Tipos de condicionales en Lua:
 
-* `if`: Se utiliza para verificar una condición y ejecutar un código si se cumple.
-* `elseif`: Se utiliza para verificar una condición si la condición anterior no se ha cumplido.
-* `else`: Se utiliza para ejecutar un código si ninguna de las condiciones anteriores se ha cumplido.
-* `end`: Se utiliza para finalizar una estructura condicional.
+1. `if`: Se utiliza para verificar una condición y ejecutar un código si se cumple.
+1. `elseif`: Se utiliza para verificar una condición si la condición anterior no se ha cumplido.
+1. `else`: Se utiliza para ejecutar un código si ninguna de las condiciones anteriores se ha cumplido.
+1. `end`: Se utiliza para finalizar una estructura condicional.
 
 # Conclusión
 
