@@ -11,6 +11,7 @@ Aquí **encontrarás una colección de scripts diseñados para ayudarte a compre
 ## ¿Cómo usar esta sección?
 
 > **Comienza por los scripts más sencillos: Si eres nuevo en la programación en Lua, te recomendamos comenzar por los scripts de la sección para principiantes.**
+
 > **Lee las explicaciones:** Asegúrate de leer las explicaciones de cada script para comprender los conceptos que se utilizan.
 > **Experimenta con los scripts:** Modifica los scripts a tu gusto para experimentar con diferentes posibilidades.
 > **Pide ayuda si la necesitas:** Si tienes dudas o necesitas ayuda, no dudes en dejar un comentario en el repositorio o en el canal de YouTube.
