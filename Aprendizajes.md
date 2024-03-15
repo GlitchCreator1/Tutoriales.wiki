@@ -8,7 +8,7 @@ Aquí **encontrarás una colección de scripts diseñados para ayudarte a compre
 * **Progresión gradual:** Los scripts están ordenados por dificultad, para que puedas aprender paso a paso.
 * **Conocimientos básicos recomendados:** Se recomienda tener conocimientos básicos de programación para aprovechar al máximo esta sección.
 
-##¿Cómo usar esta sección?
+## ¿Cómo usar esta sección?
 
 Comienza por los scripts más sencillos: Si eres nuevo en la programación en Lua, te recomendamos comenzar por los scripts de la sección para principiantes.
 Lee las explicaciones: Asegúrate de leer las explicaciones de cada script para comprender los conceptos que se utilizan.
