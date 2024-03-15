@@ -2,6 +2,18 @@
 
 Las condicionales son **estructuras de control** fundamentales en la programación, y en Lua no son una excepción. Estas estructuras **te permiten tomar decisiones** y **ejecutar diferentes líneas de código** dependiendo de **una condición específica.**
 
+# ¿Qué es una condicional?
+
+**Una condicional es una estructura de control que permite tomar decisiones en un programa.** Se basa en una condición que puede ser verdadera o falsa, y en función de esto, se ejecuta un código u otro.
+
+En otras palabras:
+
+1. **Si la condición se cumple:** Se ejecuta un conjunto de instrucciones.
+1. **Si la condición no se cumple:** Se ejecuta otro conjunto de instrucciones.
+
+
+# ¿Cómo se usa una condicional?
+
 Imagina que quieres comparar dos números. Con las condicionales, puedes determinar si un número es mayor, menor o igual que otro, y ejecutar un código específico para cada caso.
 
 **Ejemplo:**
