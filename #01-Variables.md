@@ -16,6 +16,8 @@ Para definir una variable en Lua, simplemente le asignamos un nombre y un valor 
 
 `suscriptores = 16 -- Variable numérica`
 
+`verificado = false -- Variable booleana` Esta variable la veremos más adelante y solo se compone de true o false.
+
 En este código, hemos creado tres variables:
 
 * **nombre:** Almacena el nombre de Buben como una cadena de texto.
