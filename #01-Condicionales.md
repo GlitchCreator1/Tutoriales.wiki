@@ -1,0 +1,40 @@
+# Introducción
+
+Las condicionales son **estructuras de control** fundamentales en la programación, y en Lua no son una excepción. Estas estructuras **te permiten tomar decisiones** y **ejecutar diferentes líneas de código** dependiendo de **una condición específica.**
+
+Imagina que quieres comparar dos números. Con las condicionales, puedes determinar si un número es mayor, menor o igual que otro, y ejecutar un código específico para cada caso.
+
+**Ejemplo:**
+
+`numero1 = 7 --- Definimos nuestros valores.`
+
+`numero2 = 27`
+
+`if numero1 < numero2 then` Si la condicion se cumple
+
+  `print(numero1, "es menor que", numero2)` Se ejecuta este codigo.
+
+`elseif numero1 > numero2 then` Si no se cumple la primera condicion y esta se cumple
+
+  `print(numero2, "es menor que", numero1)` Se ejecuta este codigo.
+
+`elseif numero1 == numero2 then` Si ninguna de las condiciones anteriores se cumplen
+
+  `print(numero1, "y", numero2, "son iguales.")` Se ejecuta este codigo.
+
+`end`
+
+En este ejemplo, primero definimos dos variables, `numero1` y `numero2`. Luego, utilizamos un `if` para verificar si `numero1` es menor que `numero2`. Si la condición se cumple, se imprime un mensaje que indica que `numero1` es menor que `numero2`. De lo contrario, se verifica si `numero1` es mayor que `numero2`. Si ninguna de las dos condiciones anteriores se cumple, se imprime un mensaje que indica que `numero1` y `numero2` son iguales.
+
+# Las ventajas de usar condicionales:
+
+* Permiten crear **códigos más flexibles y adaptables** a diferentes situaciones.
+* Ayudan a **organizar y estructurar** tu código de forma más lógica.
+* Te permiten **controlar el flujo de ejecución** de tu programa.
+
+# Tipos de condicionales en Lua:
+
+* `if`: Se utiliza para verificar una condición y ejecutar un código si se cumple.
+* `elseif`: Se utiliza para verificar una condición si la condición anterior no se ha cumplido.
+* `else`: Se utiliza para ejecutar un código si ninguna de las condiciones anteriores se ha cumplido.
+* `end`: Se utiliza para finalizar una estructura condicional.
