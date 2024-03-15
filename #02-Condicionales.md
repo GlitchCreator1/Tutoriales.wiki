@@ -38,3 +38,7 @@ En este ejemplo, primero definimos dos variables, `numero1` y `numero2`. Luego, 
 * `elseif`: Se utiliza para verificar una condición si la condición anterior no se ha cumplido.
 * `else`: Se utiliza para ejecutar un código si ninguna de las condiciones anteriores se ha cumplido.
 * `end`: Se utiliza para finalizar una estructura condicional.
+
+# Conclusión
+
+**Las condicionales en Lua** son estructuras de control que te permiten **tomar decisiones** y **ejecutar diferentes acciones** en función de una **condición específica**. Son como los "si... entonces..." del lenguaje de la programación, permitiéndote crear **códigos más flexibles y adaptables** a diferentes situaciones.
