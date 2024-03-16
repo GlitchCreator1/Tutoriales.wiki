@@ -1,6 +1,6 @@
 # Introducción
 
-**En el mundo de la programación, las variables son herramientas esenciales. Son como contenedores que nos permiten almacenar y manipular datos dentro de nuestro código.** Imaginemos que queremos crear un programa que hable sobre Buben, un youtuber famoso. Para ello, necesitaremos guardar información sobre él, como su nombre, edad y número de suscriptores. Aquí es donde entran en juego las variables.
+**En el mundo de la programación, las variables son herramientas esenciales. Son como contenedores que nos permiten almacenar y manipular datos dentro de nuestro código.** Imaginemos que queremos crear un programa que hable sobre Buben, un youtuber nada famoso. Para ello, necesitaremos guardar información sobre él, como su nombre, edad y número de suscriptores. Aquí es donde entran en juego las variables.
 
 # ¿Qué es una variable?
 
