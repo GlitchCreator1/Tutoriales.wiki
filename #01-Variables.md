@@ -14,7 +14,7 @@ Para definir una variable en Lua, simplemente le asignamos un nombre y un valor 
 
 `edad = 999 -- Variable numérica`
 
-`suscriptores = 16 -- Variable numérica`
+`suscriptores = 24 -- Variable numérica`
 
 `verificado = false -- Variable booleana` Esta variable la veremos más adelante y solo se compone de true o false.
 
@@ -34,7 +34,7 @@ Por ejemplo, podemos usar las variables que definimos anteriormente para imprimi
 
 Este código imprimirá el siguiente mensaje en la consola:
 
-`Se llama Buben su edad es 999 años, y tiene 16 suscriptores`
+`Se llama Buben su edad es 999 años, y tiene 24 suscriptores`
 
 # Tipos de variables
 
