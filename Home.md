@@ -21,7 +21,7 @@ Aquí **encontrarás una colección de scripts diseñados para ayudarte a compre
 * **Requisitos para instalar el programa de Roblox Studio:** https://create.roblox.com/docs/es-es/studio/setting-up-roblox-studio
 * **Instala Roblox Studio:** https://create.roblox.com/landing
 * **Documentación oficial de Lua:** https://www.lua.org/docs.html
-* **Tutoriales de Roblox Studio:** https://create.roblox.com/docs/tutorials/first-experience
+* **Documentación oficial de Roblox Studio:** https://create.roblox.com/docs/tutorials/first-experience
 * **Canal de YouTube:** https://www.youtube.com/@ElBubens/featured
 
 ## **¡Esperamos que esta sección te sea útil para aprender y mejorar tus habilidades en la programación de Lua!**
