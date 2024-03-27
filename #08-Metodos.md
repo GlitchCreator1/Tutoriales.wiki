@@ -6,3 +6,5 @@ En Roblox Studio, existen tres métodos específicos para las instancias: `:Clon
 
 ### `:Clone()` 
 Este método crea una copia exacta de una instancia existente. La nueva instancia tendrá las mismas propiedades, configuraciones y comportamiento que la original. Esto es útil para crear objetos repetitivos o para modificar una copia sin afectar al original.
+
+**Ejemplo:**
