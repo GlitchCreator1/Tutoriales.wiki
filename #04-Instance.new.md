@@ -31,7 +31,7 @@ En el siguiente código, creamos una nueva pieza ("part"), le asignamos un color
 
 ![Pantallazo 27-03-2024 12 26 53](https://github.com/ElBubens/Tutoriales/assets/150555634/e28f5f98-93ce-436a-8883-691da68cab8c)
 
-# Conclusion: 
+# Conclusión: 
 
 Instance.new es una **herramienta poderosa** que te **permite crear objetos** dinámicamente en tus juegos de Roblox Studio. Experimenta con ella y descubre todo lo que puedes crear.
 
