@@ -23,7 +23,7 @@ En Roblox Studio, **existen tres métodos** específicos para las instancias: `:
 
 **En el ejemplo anterior, realizamos un script** que lo único **que hace** es que **cuando se haga clic en la pieza, la pieza se destruye.**
 
-### `:ClearAllChildren() `
+### `:ClearAllChildren()`
 
 **Este método elimina todos los descendientes de una instancia sin eliminar la instancia en sí.** Es útil p**ara vaciar un contenedor o para eliminar un grupo de objetos sin afectar a la estructura principal.**
 
