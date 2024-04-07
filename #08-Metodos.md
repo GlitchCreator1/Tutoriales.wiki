@@ -4,16 +4,16 @@ En Roblox Studio, **existen tres métodos** específicos para las instancias: `:
 
 # Explicación de los métodos:
 
-### `:Clone()` 
+#### `:Clone()` 
 **Este método crea una copia exacta de una instancia existente.** La nueva instancia **tendrá las mismas propiedades, configuraciones y comportamiento** que la original, **a no ser que sean modificados** Esto es útil para crear objetos repetitivos o para modificar una copia sin afectar al original.
 
-### **Ejemplo:**
+#### **Ejemplo:**
 
 ![Pantallazo 02-04-2024 09 46 13](https://github.com/ElBubens/Tutoriales/assets/150555634/83183f74-dd1c-406d-bdf6-1a97836ccec5)
 
 **En el ejemplo anterior, realizamos un script** cuya **función es clonar la misma parte,** **con la única diferencia que aparezcan en las coordenadas** `-6.4, 0.5, 166.6` del mapa.
 
-### `:Destroy()`
+#### `:Destroy()`
 
 **Este método elimina una instancia y todos sus descendientes del juego.** Es importante **tener en cuenta que esta acción es irreversible.** **Se utiliza para eliminar objetos que ya no son necesarios o para liberar memoria.**
 
