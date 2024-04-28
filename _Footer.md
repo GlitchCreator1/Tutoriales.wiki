@@ -15,3 +15,5 @@ Aquí encontrarás una colección diversa de scripts que abarcan una amplia gama
 * **Prioriza la seguridad.** Recuerda que la seguridad es lo más importante. No ejecutes scripts de procedencia desconocida y asegúrate de comprender completamente el código antes de ejecutarlo.
 
 ### ¡Esperamos que esta sección te sea de gran utilidad!
+
+# Créditos: Esta guía está elaborada para usuarios que deseen aprender programación en Roblox. Por lo tanto, priorizamos brindar información que esté redactada de forma correcta y bien explicada. Hemos utilizado la ayuda de "Inteligencia Artificial" (IA). En este caso, hemos utilizado la inteligencia artificial de nombre "Gemini", la cual fue creada por Google. Es importante destacar que **toda la información ha sido verificada y comprobada por nuestro equipo antes de su publicación** para garantizar su precisión y confiabilidad. ¡Gracias por leer!
