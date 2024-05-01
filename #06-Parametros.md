@@ -11,7 +11,9 @@ Los parámetros son **variables especiales** que se utilizan para **pasar inform
 En Roblox Lua, existen dos tipos principales de parámetros:
 
 1. **Texto:** Estos parametros te pueden servir para definir el nombre de un objeto, color de un objeto, material de un objento, entre otros. Es necesario que esten entre comillas dobles ("")
+
 1. **Numérico:** Pueden servir para definir la transparencia, posicion, entre otros. No tienen que estar entre comillas dobles.
+
 1. **Booleano:** Para indicar si la pieza está anclada, si es traspasable, si es tocable, entre otros. Los parámetros booleanos pueden ser true o false y no llevan comillas.
 
 IMAGEN SCRIPT 1
