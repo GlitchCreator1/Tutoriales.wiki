@@ -1,6 +1,6 @@
 # Introducción
 
-**En el mundo de la programación, las variables son herramientas esenciales. Son como contenedores que nos permiten almacenar y manipular datos dentro de nuestro código.** Imaginemos que queremos crear un programa que hable sobre Buben, un youtuber nada famoso. Para ello, necesitaremos guardar información sobre él, como su nombre, edad y número de suscriptores. Aquí es donde entran en juego las variables.
+**En el mundo de la programación, las variables son herramientas esenciales. Son como contenedores que nos permiten almacenar y manipular datos dentro de nuestro código.** Imaginemos que queremos crear un programa que hable sobre Glitch Creator, un youtuber nada famoso. Para ello, necesitaremos guardar información sobre él, como su nombre, edad y número de suscriptores. Aquí es donde entran en juego las variables.
 
 # ¿Qué es una variable?
 
@@ -10,7 +10,7 @@
 
 Para definir una variable en Lua, simplemente le asignamos un nombre y un valor utilizando el operador de asignación = Por ejemplo:
 
-`nombre = "Buben" -- Variable tipo texto`
+`nombre = "Glitch" -- Variable tipo texto`
 
 `edad = 999 -- Variable numérica`
 
@@ -20,9 +20,9 @@ Para definir una variable en Lua, simplemente le asignamos un nombre y un valor 
 
 En este código, hemos creado tres variables:
 
-* **nombre:** Almacena el nombre de Buben como una cadena de texto.
-* **edad:** Almacena la edad de Buben como un número entero.
-* **suscriptores:** Almacena el número de suscriptores de Buben como un número entero.
+* **nombre:** Almacena el nombre de Glitch como una cadena de texto.
+* **edad:** Almacena la edad de Glitch como un número entero.
+* **suscriptores:** Almacena el número de suscriptores de Glitch como un número entero.
 
 # ¿Cómo se usa una variable?
 
@@ -34,7 +34,7 @@ Por ejemplo, podemos usar las variables que definimos anteriormente para imprimi
 
 Este código imprimirá el siguiente mensaje en la consola:
 
-`Se llama Buben su edad es 999 años, y tiene 24 suscriptores`
+`Se llama Glitch su edad es 999 años, y tiene 24 suscriptores`
 
 # Tipos de variables
 
