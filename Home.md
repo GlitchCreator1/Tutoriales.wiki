@@ -22,6 +22,6 @@ Aquí **encontrarás una colección de scripts diseñados para ayudarte a compre
 * **Instala Roblox Studio:** https://create.roblox.com/landing
 * **Documentación oficial de Lua:** https://www.lua.org/docs.html
 * **Documentación oficial de Roblox Studio:** https://create.roblox.com/docs/tutorials/first-experience
-* **Canal de YouTube:** https://www.youtube.com/@ElBubens/featured
+* **Canal de YouTube:** https://www.youtube.com/@GlitchCreator1
 
 ## **¡Esperamos que esta sección te sea útil para aprender y mejorar tus habilidades en la programación de Lua!**
