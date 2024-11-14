@@ -9,7 +9,7 @@ Las condicionales son **estructuras de control** fundamentales en la programaci�
 En otras palabras:
 
 1. **Si la condición se cumple:** Se ejecuta un conjunto de instrucciones.
-1. **Si la condición no se cumple:** Se ejecuta otro conjunto de instrucciones.
+1. **Si la condición NO se cumple:** Se ejecuta otro conjunto de instrucciones.
 
 
 # ¿Cómo se usa una condicional?
