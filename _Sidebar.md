@@ -7,7 +7,7 @@
 
 * **Tutoriales:**
 
-  * **Canal de YouTube: https://www.youtube.com/@ElBubens/featured**
+  * **Canal de YouTube: https://www.youtube.com/GlitchCreator1**
   * **Blog de Roblox: https://blog.roblox.com/**
 
 * **Foros y comunidades:**
