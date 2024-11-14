@@ -16,7 +16,7 @@ Aunque **también podrías utilizar** **solo `Instance.new("Part")`** en caso de
 
 ![Pantallazo 27-03-2024 12 11 17](https://github.com/ElBubens/Tutoriales/assets/150555634/a3408d0c-fd37-43f6-925a-af5cd26b135d)
 
-Todos los objetos que puedes crear con esta funcion son los objetos que tu puedes crear actualmente en Roblox Studio:
+Todos los objetos que puedes crear con esta función son los objetos que tu puedes crear actualmente en Roblox Studio se encuentran en:
 
 ###  [Información sobre Creación](https://create.roblox.com/docs/es-es/creation)
 
